@@ -18,13 +18,29 @@ Todas usan el formato `SKILL.md`, así que funcionan en Claude Code, Gemini CLI,
 
 ## Instalar
 
+Toda la colección:
+
 ```bash
 pnpm dlx skills add shouydev/shouy-skills
 ```
 
-El instalador te pregunta qué skills quieres, para qué agentes (Claude Code, Gemini CLI, Antigravity, Cursor y otros) y si van en el proyecto o en todo tu equipo. Si no usas pnpm, cambia `pnpm dlx` por `npx`.
+Solo una skill:
 
-Para actualizar lo instalado: `pnpm dlx skills update`.
+```bash
+pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons
+```
+
+Ver las disponibles sin instalar:
+
+```bash
+pnpm dlx skills add shouydev/shouy-skills --list
+```
+
+Actualizar las instaladas:
+
+```bash
+pnpm dlx skills update
+```
 
 ## Estructura
 

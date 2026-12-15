@@ -12,8 +12,6 @@ It uses the shared `SKILL.md` format, so the same folder works in Claude Code, G
 pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons
 ```
 
-The installer asks which agents you want it for.
-
 ## Use
 
 Ask in your own words: "make me a pixel icon of a trophy" or "add a padlock to my icon set".

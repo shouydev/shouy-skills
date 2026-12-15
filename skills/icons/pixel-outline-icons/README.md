@@ -12,8 +12,6 @@ Usa el formato común `SKILL.md`, así que la misma carpeta sirve para Claude Co
 pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons
 ```
 
-El instalador te pregunta para qué agentes la quieres.
-
 ## Usar
 
 Pídelo con tus palabras: "hazme un icono pixel de un trofeo" o "agrega un candado a mi set de iconos".
