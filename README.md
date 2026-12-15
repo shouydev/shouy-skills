@@ -2,6 +2,8 @@
 
 Español · [English](README.en.md)
 
+[![skills.sh](https://skills.sh/b/shouydev/shouy-skills)](https://skills.sh/shouydev/shouy-skills)
+
 Mi colección personal de skills para agentes de IA. Aquí guardo las que creo y las que encuentro por internet y uso de verdad. Las que dejan de servirme, se van.
 
 Todas usan el formato `SKILL.md`, así que funcionan en Claude Code, Gemini CLI, Antigravity y otros agentes compatibles.
@@ -16,19 +18,13 @@ Todas usan el formato `SKILL.md`, así que funcionan en Claude Code, Gemini CLI,
 
 ## Instalar
 
-Desde GitHub, eligiendo una skill:
-
-```
-pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons -g -a claude-code -a gemini-cli -a antigravity
+```bash
+pnpm dlx skills add shouydev/shouy-skills
 ```
 
-Desde una copia local, en la raíz del proyecto:
+El instalador te pregunta qué skills quieres, para qué agentes (Claude Code, Gemini CLI, Antigravity, Cursor y otros) y si van en el proyecto o en todo tu equipo. Si no usas pnpm, cambia `pnpm dlx` por `npx`.
 
-```
-pnpm dlx skills add ./ --skill pixel-outline-icons -g -a claude-code -a gemini-cli -a antigravity
-```
-
-Sin `--skill`, el instalador te deja elegir. Al cambiar una skill, repite el comando para actualizar la copia instalada.
+Para actualizar lo instalado: `pnpm dlx skills update`.
 
 ## Estructura
 

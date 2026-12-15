@@ -8,11 +8,11 @@ Usa el formato común `SKILL.md`, así que la misma carpeta sirve para Claude Co
 
 ## Instalar
 
-Desde la raíz de [shouy-skills](../../../README.md):
+```bash
+pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons
+```
 
-```
-pnpm dlx skills add ./ --skill pixel-outline-icons -g -a claude-code -a gemini-cli -a antigravity
-```
+El instalador te pregunta para qué agentes la quieres.
 
 ## Usar
 
