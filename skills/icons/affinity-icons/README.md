@@ -34,7 +34,7 @@ node scripts/preview.mjs icons preview.html 16,24,48
 
 La skill está escrita en inglés, pero puedes pedirle los iconos en español.
 
-- `SKILL.md`: forma de trabajar, revisión y nombres
+- `SKILL.md`: forma de trabajar, revisión, nombres y categorías
 - `references/affinity-mcp.md`: lo aprendido al usar el MCP de Affinity
 - `scripts/draw-pixels.js`: dibuja iconos pixel en Affinity a partir de texto
 - `scripts/normalize-svg.mjs`: limpia los SVG exportados, sin dependencias

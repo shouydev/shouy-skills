@@ -32,7 +32,7 @@ node scripts/preview.mjs icons preview.html 16,24,48
 
 ## Contents
 
-- `SKILL.md`: workflow, review and naming
+- `SKILL.md`: workflow, review, naming and categories
 - `references/affinity-mcp.md`: lessons from using the Affinity MCP
 - `scripts/draw-pixels.js`: draws pixel icons in Affinity from text
 - `scripts/normalize-svg.mjs`: cleans exported SVGs, no dependencies

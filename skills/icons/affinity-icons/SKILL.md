@@ -82,6 +82,25 @@ Few icons come out right on the first try. Fix and repeat.
 - No numbers to tell versions apart: never `send-2`.
 - Uses and synonyms go in search tags.
 
+## Categories
+
+An icon can belong to several categories. The project decides which categories exist.
+
+- **The main category** comes from the main object. List it first: it decides which Affinity file holds the drawing.
+- **Every recognizable part counts,** including a small symbol in a corner. A calendar with a back arrow is in time and in arrows.
+- **Obvious meanings count too.** A soccer ball is sports and also entertainment.
+- **Test each one:** would someone browsing that category expect this icon? If not, use a search tag. One to three categories is normal.
+- **Never duplicate the SVG** to place an icon in another category.
+
+Record categories and tags in one data file that a website can read, such as `icons.json`, when each icon is approved:
+
+```json
+"calendar-back": {
+  "categories": ["time", "arrows"],
+  "tags": ["previous", "reschedule"]
+}
+```
+
 ## Originality
 
 Study other libraries for metaphors and style. Do not trace them on your own initiative. If the user asks to reproduce a reference, note which icons come from it and remind them to check its license before publishing. Generic shapes (arrow, check, menu) will always look alike. For everything else, decide the silhouette yourself.
