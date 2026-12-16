@@ -15,7 +15,6 @@ They all use the `SKILL.md` format, so they work in Claude Code, Gemini CLI, Ant
 | Skill | What it does | Origin |
 | --- | --- | --- |
 | [affinity-icons](skills/icons/affinity-icons/) | Creates icon libraries in Affinity, in any style, and exports them to clean SVG | Own |
-| [pixel-outline-icons](skills/icons/pixel-outline-icons/) | Draws 11×11 pixel outline icons and exports them to SVG | Own |
 
 ## Install
 
@@ -28,7 +27,7 @@ pnpm dlx skills add shouydev/shouy-skills
 A single skill:
 
 ```bash
-pnpm dlx skills add shouydev/shouy-skills --skill pixel-outline-icons
+pnpm dlx skills add shouydev/shouy-skills --skill affinity-icons
 ```
 
 See what is available without installing:
