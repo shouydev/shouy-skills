@@ -27,7 +27,7 @@ Los scripts de limpieza y muestra también funcionan solos:
 
 ```
 node scripts/normalize-svg.mjs exportados icons --canvas 24
-node scripts/preview.mjs icons preview.html 16,24,48
+node scripts/preview.mjs icons preview.html 24,48,72
 ```
 
 ## Contenido

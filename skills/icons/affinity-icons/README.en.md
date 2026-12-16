@@ -27,7 +27,7 @@ The cleaning and preview scripts also work on their own:
 
 ```
 node scripts/normalize-svg.mjs exported icons --canvas 24
-node scripts/preview.mjs icons preview.html 16,24,48
+node scripts/preview.mjs icons preview.html 24,48,72
 ```
 
 ## Contents

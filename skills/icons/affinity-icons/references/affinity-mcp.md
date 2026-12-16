@@ -16,6 +16,7 @@ Found by testing on Windows in December 2026. Check them again if Affinity chang
 - Set `createArtboard = true` for the first artboard. Add the rest with `DocumentCommand.createAddArtboard`, using a rectangle `ShapeNodeDefinition`.
 - Add icons with `doc.addNode(definition)` in document coordinates: add the artboard's `spreadBaseBox.x` and `.y`. Affinity places each one inside the artboard under it.
 - Name artboards and layers with `node.userDescription`.
+- `scripts/draw-pixels.js` refuses to overwrite an existing `<CATEGORY>.af` file on Desktop. When adding variants or new batches to an existing category, use a temporary batch `CATEGORY` (for example `interface-batch2`) and merge approved artboards into the category `.af` file in Affinity.
 
 ## Strokes
 
