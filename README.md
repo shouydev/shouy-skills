@@ -14,6 +14,7 @@ Todas usan el formato `SKILL.md`, así que funcionan en Claude Code, Gemini CLI,
 
 | Skill | Para qué sirve | Origen |
 | --- | --- | --- |
+| [affinity-icons](skills/icons/affinity-icons/) | Crear librerías de iconos en Affinity, en cualquier estilo, y exportarlas a SVG limpio | Propia |
 | [pixel-outline-icons](skills/icons/pixel-outline-icons/) | Dibujar iconos pixel de contorno en 11×11 y exportarlos a SVG | Propia |
 
 ## Instalar
